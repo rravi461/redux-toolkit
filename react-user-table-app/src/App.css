@@ -1,0 +1,111 @@
+.mini__project-title{
+  font-size: 1rem;
+  text-align: center;
+  color: #666;
+}
+.page-title {
+  font-size: 4rem;
+  text-align: center;
+  color: #666;
+}
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #666;
+}
+.nav-menu{
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+.nav-menu li a {
+  text-decoration: none;
+  color: #111;
+  font-weight: 500;
+  font-size: 16px;
+  padding: 12px 12px;
+  transition: color 0.3s;
+}
+.nav-menu li a:hover {
+  color: #38bdf8; /* sky blue */
+}
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  margin-top: 15px;
+}
+.admin-subtitle {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+.add-user-btn {
+  padding: 10px 20px;
+  background-color: #2563eb; /* Blue */
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.add-user-btn:hover {
+  background-color: #1e40af;
+  transform: scale(1.03);
+}
+.delete-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px; /* Optional spacing */
+}
+.delete-all-btn {
+  padding: 10px 20px;
+  background-color: #dc2626; /* Tailwind red-600 */
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.delete-all-btn:hover {
+  background-color: #b91c1c; /* red-700 */
+  transform: scale(1.03);
+}
+.user-list{
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.user-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  border-bottom: 1px solid #ddd;
+  font-size: 16px;
+  position: relative;
+}
+.delete-btn {
+  background: transparent;
+  border: none;
+  color: red;
+  cursor: pointer;
+  font-size: 18px;
+  transition: transform 0.2s ease;
+}
+
+.delete-btn:hover {
+  transform: scale(1.2);
+  color: darkred;
+}
